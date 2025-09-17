@@ -1,0 +1,28 @@
+body {
+}
+.card {
+	background-color: black;
+	width: max-content;
+	border-radius: 12px;
+}
+h1 {
+	background-color: beige;
+	width: max-content;
+	border-radius: 8px;
+	font-size: 25px;
+	padding: 4px;
+	margin-left: 8px;
+}
+h2 {
+	width: max-content;
+	background-color: beige;
+	border-radius: 8px;
+	padding: 4px;
+	font-weight: bold;
+	font-size: 16px;
+	margin-left: 8px;
+}
+img {
+	margin: 5px;
+	border: solid 5px beige;
+}
