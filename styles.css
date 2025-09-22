@@ -1,9 +1,11 @@
 body {
 }
-.card {
+main {
+	margin: auto;
 	background-color: black;
 	width: max-content;
 	border-radius: 12px;
+	padding: 20px;
 }
 h1 {
 	background-color: beige;
@@ -25,4 +27,13 @@ h2 {
 img {
 	margin: 5px;
 	border: solid 5px beige;
+}
+.descd {
+	background-color: beige;
+}
+.desc {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	margin: 0 0 8px 0;
 }
